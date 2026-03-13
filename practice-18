@@ -1,0 +1,29 @@
+#disk usage
+import shutil
+total,used,free = shutil.disk_usage("/")
+disk_usage_percentage = (used / total) * 100
+print("total disk_usage:",total)
+print("used disk_usage:",used)
+print("free disk_usage:",free)
+print("disk_usage percentage:",disk_usage_percentage)
+
+#check if the process is running
+import os 
+process_name = "python"
+result = os.popen("tasklist" if os.name == "nt" else "ps -ef" ).read()
+if process_name in result:
+    print("process is running")
+else:
+    print("process is not running")
+
+
+import os 
+process_name = "python"
+result = os.popen("tasklist" if os.name == "nt" else "ps -ef") .read()
+if process_name in result :
+    print("process is running")
+else:
+    print("process is not running")
+
+
+
